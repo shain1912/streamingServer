@@ -1,0 +1,16 @@
+# 1. Ignore Everything
+*
+
+# 2. Whitelist 'deployment' folder
+!deployment/
+!deployment/**
+
+# 3. Whitelist this file
+!.gitignore
+
+# 4. Security & Cleanup (Must be ignored even in whitelisted folders)
+.env
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
